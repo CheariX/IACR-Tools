@@ -7,6 +7,7 @@ All releases are on [GitHub](https://github.com/archechef/IACR-Tools/releases); 
 - **Zotero 11** is supported (Zotero 8 and later still are).
 - In Zotero 11, right-clicking a collection or library no longer selects it. The IACR commands apply to the one that was right-clicked, not to the one that happens to be selected.
 - With several collections selected, the commands for papers apply to all of them; before, only the first was used, without saying so.
+- The button in the preferences that downloads CryptoBib again did nothing; it works now.
 
 ## 1.7.0 — 2026-10-08
 

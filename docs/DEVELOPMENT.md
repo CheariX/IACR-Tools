@@ -162,6 +162,7 @@ All three use system colours (`Canvas`, `Field`, `GrayText`, `AccentColor`, `lig
 | `duplicates.test.js` | grouping, `DuplicateFinder`, `DuplicatesView` |
 | `project-folder.test.js` | Link Project Folder, on a real temporary folder (Node makes the junction) |
 | `concurrency.test.js`, `progress.test.js`, `list-dialog.test.js` | helpers, the progress view, the paste box script |
+| `preferences.test.js` | the preference pane's script |
 | `bundle.test.js` | the **built** plugin in a VM: bootstrap, chrome registration, menus, commands, windows, preferences, shutdown |
 
 ## Conventions
